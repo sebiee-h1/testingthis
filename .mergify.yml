@@ -1,0 +1,9 @@
+queue_rules:
+  - name: test"><b>a</b>
+priority_rules:
+  - name: testing
+    priority: medium
+    conditions:
+      - and:
+          - base = main
+    allow_checks_interruption: false
